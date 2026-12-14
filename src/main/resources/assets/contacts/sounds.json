@@ -1,0 +1,8 @@
+{
+  "notification": {
+    "subtitle": "subtitles.contacts.notification",
+    "sounds": [
+      "contacts:notification"
+    ]
+  }
+}

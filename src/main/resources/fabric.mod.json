@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "contacts",
+  "version": "${version}",
+  "name": "Contacts",
+  "description": "NovaOS telefon sistemi: arama, Voice Chat, canli kamera, FaceTime, App Store.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.contacts.Contacts"],
+    "client": ["dev.contacts.client.ContactsClient"],
+    "voicechat": ["dev.contacts.voice.ContactsVoicePlugin"]
+  },
+  "depends": {
+    "fabricloader": "*",
+    "fabric-api": "*",
+    "minecraft": "*",
+    "java": ">=25"
+  },
+  "suggests": {
+    "voicechat": "*"
+  }
+}
