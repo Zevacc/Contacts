@@ -95,4 +95,4 @@ See the `LICENSE` file for the complete license text.
 
 ** Contacts — More than just a phone.
 
-Developed by Zevacc / Shape Studios.
+Developed by Zevacc / Shape Studios. **
